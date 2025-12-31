@@ -1,0 +1,114 @@
+package com.test1;
+
+public class CoreRepoInheritance {
+	private long id;
+	private String name;
+	private String email;
+	private String role;
+	private String department;
+	private Integer experienceYears;
+	private boolean active;
+	private String createdDate;
+	private String projectName;
+	private String managerName;
+
+	public CoreRepoInheritance() {
+
+	}
+
+	public CoreRepoInheritance(long id, String name, String email, String role, String department,
+			Integer experienceYears, boolean active, String createdDate, String projectName, String managerName) {
+		super();
+		this.id = id;
+		this.name = name;
+		this.email = email;
+		this.role = role;
+		this.department = department;
+		this.experienceYears = experienceYears;
+		this.active = active;
+		this.createdDate = createdDate;
+		this.projectName = projectName;
+		this.managerName = managerName;
+	}
+
+	public long getId() {
+		return id;
+	}
+
+	public void setId(long id) {
+		this.id = id;
+	}
+
+	public String getName() {
+		return name;
+	}
+
+	public void setName(String name) {
+		this.name = name;
+	}
+
+	public String getEmail() {
+		return email;
+	}
+
+	public void setEmail(String email) {
+		this.email = email;
+	}
+
+	public String getRole() {
+		return role;
+	}
+
+	public void setRole(String role) {
+		this.role = role;
+	}
+
+	public String getDepartment() {
+		return department;
+	}
+
+	public void setDepartment(String department) {
+		this.department = department;
+	}
+
+	public Integer getExperienceYears() {
+		return experienceYears;
+	}
+
+	public void setExperienceYears(Integer experienceYears) {
+		this.experienceYears = experienceYears;
+	}
+
+	public boolean isActive() {
+		return active;
+	}
+
+	public void setActive(boolean active) {
+		this.active = active;
+	}
+
+	public String getCreatedDate() {
+		return createdDate;
+	}
+
+	public void setCreatedDate(String createdDate) {
+		this.createdDate = createdDate;
+	}
+
+	public String getProjectName() {
+		return projectName;
+	}
+
+	public void setProjectName(String projectName) {
+		this.projectName = projectName;
+	}
+
+	public String getManagerName() {
+		return managerName;
+	}
+
+	public void setManagerName(String managerName) {
+		this.managerName = managerName;
+	}
+
+}
